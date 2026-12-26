@@ -7,15 +7,7 @@ We propose SEDMS, a Space-Efficient framework for Dynamic Metric Selection. SEDM
 
 
 
-## File Structure
-Coding/
-├── main_SEDMS.m             # Main streaming loop
-        ├── spaceReleasing_SEDMS.m  # Frequent Directions sketch 
-├── featureSelectionFun7.m  # Joint matrix factorization solver
-├── calculate_results.m  # calculate results
-├── compute_accuracy.m   # calculate results
-├── litekmeans.m         # calculate results
-└── calculate_dynamic_clustering_results.m   # calculate results
+
 
 ## Datasets
 We evaluate SEDMS on four datasets derived from public network traffic benchmarks.All packets are featurized with D=115 telemetry metrics using the [Kitsune feature extractor] (https://github.com/ymirsky/Kitsune-py)
